@@ -199,6 +199,12 @@
       "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V1.2/youtube.apk"
     },
     {
+      "name": "Metube",
+      "version": "7.3",
+      "icon": "https://github.com/Bkmine175/AL-STORE/raw/597386eaabb53e3ef1e296878198fde1e6da44e7/icon_metube.png",
+      "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V7378vxjdldllls/MeeTube_3.7.8_arm64-v8a.apk"
+    },
+    {
       "name": "YouTube black",
       "version": "21.36.45",
       "icon": "https://github.com/Bkmine175/AL-STORE/raw/5be25d4a53ccb8a2fc971b674867497846132195/icon_youtubebk.png",

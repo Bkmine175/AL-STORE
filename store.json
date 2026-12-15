@@ -523,6 +523,12 @@
       "url": "https://github.com/Bkmine175/AL-STORE/releases/download/7.8.1/iron-tv-max.apk"
       },
     {
+      "name": "king 365",
+      "version": "5.5",
+      "icon": "https://github.com/Bkmine175/AL-STORE/raw/73fb2a4100f97f36aba9f0e8b2365db2bd8383cf/icon_king.png",
+      "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V62728292hdhd/KING+365+TV.apk"
+      },
+    {
       "name": "Xsuper",
       "version": "1.0",
       "icon": "https://github.com/Bkmine175/AL-STORE/raw/6637dd83c75671f9f7edbb2447e28e980190e39c/icon_xsuper.png",
@@ -545,12 +551,6 @@
       "version": "1.4",
       "icon": "https://github.com/Bkmine175/AL-STORE/raw/358a2d0d59719248412dddee9a9f406d23cdd823/icon_setting.png",
       "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V727525261919/settingsapp.apk"
-      },
-    {
-      "name": "cowboy test",
-      "version": "1.0",
-      "icon": "https://github.com/Bkmine175/AL-STORE/raw/6637dd83c75671f9f7edbb2447e28e980190e39c/icon_xsuper.png",
-      "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V838289%2392/scanercowboynew.apk"
       },
     {
       "name": "Tasks",

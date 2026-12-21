@@ -92,9 +92,15 @@
     },
     {
       "name": "Coolray hub",
-      "version": "6.8",
+      "version": "7.0",
       "icon": "https://github.com/Bkmine175/AL-STORE/raw/e820834f32a70e06a21fa84b1f271a3d9e907286/icon_coolhuv.png",
-      "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V73738389393hdhdj/CoolrayHub_v6.8.1.apk"
+      "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V62729292992/CoolrayHub_v7.0.apk"
+    },
+    {
+      "name": "Auto sentry",
+      "version": "7.0",
+      "icon": "https://github.com/Bkmine175/AL-STORE/raw/69b26b1a54100f9ace36147c53ddea95889ea2be/icon_autosentrry.png",
+      "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V6377282939/AutoSentry_v7.0.apk"
     },
     {
       "name": "3D coolray",

@@ -283,6 +283,12 @@
       "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V637282992/WAZE.apk"
     }, 
     {
+      "name": "Horizn nav",
+      "version": "1.0.0",
+      "icon": "https://github.com/Bkmine175/AL-STORE/raw/7f618bbd92c85cf1c5e08e2d1120a14d61b7691e/icon_horizonnav.png",
+      "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V73738383883/HorizonNav-public.1.apk"
+    }, 
+    {
       "name": "Widget Maps",
       "version": "1.0",
       "icon": "https://github.com/Bkmine175/AL-STORE/raw/bab6b505af7bea67e965c33e2ff05f466677e9cd/icon_widgetnav.png",

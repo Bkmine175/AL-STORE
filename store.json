@@ -349,6 +349,18 @@
       "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V7474849/deezer.apk"
     },
     {
+      "name": "Yuma",
+      "version": "9.2.2",
+      "icon": "https://github.com/Bkmine175/AL-STORE/raw/240d39753cfd19463c4661db286960183f7288c3/icon_yma.png",
+      "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V7378282929/Yuma.apk"
+    },
+      {
+      "name": "findmycar",
+      "version": "1.8.2",
+      "icon": "https://github.com/Bkmine175/AL-STORE/raw/240d39753cfd19463c4661db286960183f7288c3/icon_findmycar.png",
+      "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V63737383893/FindMyCar-Car.apk"
+    },
+    {
       "name": "Netflix",
       "version": "8.0.48.1",
       "icon": "https://github.com/Bkmine175/AL-STORE/raw/835f413aac08388e90d6a5dbfc7c7d3f4c3b4d77/icon_netflix.png",
